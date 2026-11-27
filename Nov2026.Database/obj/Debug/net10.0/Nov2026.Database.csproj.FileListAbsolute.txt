@@ -12,3 +12,4 @@
 /Users/hnitthit/RiderProjects/Nov2026/Nov2026.Database/obj/Debug/net10.0/Nov2026.Database.pdb
 /Users/hnitthit/RiderProjects/Nov2026/Nov2026.Database/obj/Debug/net10.0/Nov2026.Database.genruntimeconfig.cache
 /Users/hnitthit/RiderProjects/Nov2026/Nov2026.Database/obj/Debug/net10.0/ref/Nov2026.Database.dll
+/Users/hnitthit/RiderProjects/Nov2026/Nov2026.Database/obj/Debug/net10.0/Nov2026.Database.sourcelink.json
